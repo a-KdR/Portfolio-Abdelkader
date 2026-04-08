@@ -1,0 +1,450 @@
+/* =========================================
+   1. RESET & BASE
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: radial-gradient(circle at top, #0f1720, #02050a);
+    color: #e6edf3;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   2. NAVIGATION
+   ========================================= */
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 25px 20px 0;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 1100px;
+    background: #0f141a;
+    border: 1px solid rgba(0, 255, 200, 0.18);
+    border-radius: 50px;
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.45),
+        0 0 18px rgba(0, 255, 200, 0.08);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #00ffc8;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #9da7b3;
+    font-size: 14px;
+    font-weight: 400;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #00ffc8;
+    text-shadow: 0 0 10px rgba(0, 255, 200, 0.35);
+}
+
+.nav-links a.active {
+    color: #00ffc8;
+    font-weight: 600;
+    text-shadow: 0 0 10px rgba(0, 255, 200, 0.35);
+}
+
+/* =========================================
+   3. HERO BANNER
+   ========================================= */
+.hero-banner {
+    padding: 70px 20px 30px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 900px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #9da7b3;
+    line-height: 1.8;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   4. SECTION ENTREPRISES
+   ========================================= */
+.entreprises {
+    padding: 30px 20px 70px;
+    display: flex;
+    justify-content: center;
+}
+
+.entreprises-container {
+    width: 100%;
+    max-width: 1250px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* =========================================
+   5. INTRO + BILAN
+   ========================================= */
+.section-intro,
+.bilan-card {
+    background: #0f141a;
+    border-radius: 22px;
+    padding: 30px 34px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+.intro-header,
+.bilan-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.intro-icon,
+.bilan-icon {
+    font-size: 24px;
+}
+
+.intro-header h2,
+.bilan-header h3 {
+    font-size: 28px;
+    color: #ffffff;
+}
+
+.intro-text,
+.bilan-text {
+    font-size: 15px;
+    color: #9da7b3;
+    line-height: 1.9;
+}
+
+/* =========================================
+   6. BOUTON RAPPORT PDF
+   ========================================= */
+.rapport-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: -4px;
+    margin-bottom: 4px;
+}
+
+.rapport-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 999px;
+    background: #00ffc8;
+    color: #031216;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    border: 1px solid rgba(0, 255, 200, 0.2);
+    box-shadow: 0 0 18px rgba(0, 255, 200, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.rapport-btn:hover {
+    transform: translateY(-3px);
+    background: #2effd4;
+    box-shadow: 0 0 24px rgba(0, 255, 200, 0.35);
+}
+
+/* =========================================
+   7. GRID ENTREPRISES
+   ========================================= */
+.entreprises-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+/* =========================================
+   8. CARTES ENTREPRISE
+   ========================================= */
+.entreprise-card {
+    background: #111821;
+    border-radius: 22px;
+    border: 1px solid rgba(0, 255, 200, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.entreprise-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 255, 200, 0.16);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.26);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 24px 24px 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.company-logo {
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+    background: rgba(0, 255, 200, 0.08);
+    border: 1px solid rgba(0, 255, 200, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.company-logo span {
+    color: #00ffc8;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.company-info h3 {
+    font-size: 23px;
+    color: #ffffff;
+    margin-bottom: 6px;
+    line-height: 1.3;
+}
+
+.company-period {
+    font-size: 14px;
+    color: #00ffc8;
+}
+
+/* =========================================
+   9. CONTENU CARTE
+   ========================================= */
+.card-body {
+    padding: 24px;
+}
+
+.company-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.company-meta p {
+    font-size: 14px;
+    color: #b9c3cd;
+    line-height: 1.6;
+}
+
+.meta-label {
+    color: #00ffc8;
+    font-weight: 600;
+}
+
+.company-desc {
+    font-size: 15px;
+    color: #9da7b3;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.card-section {
+    margin-bottom: 22px;
+}
+
+.card-section:last-child {
+    margin-bottom: 0;
+}
+
+.card-section h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.card-section h4 span {
+    color: #00ffc8;
+    font-weight: 700;
+}
+
+.mission-list {
+    padding-left: 20px;
+    color: #b0bac5;
+}
+
+.mission-list li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* =========================================
+   10. TAGS
+   ========================================= */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background: rgba(0, 255, 200, 0.08);
+    color: #00ffc8;
+    border: 1px solid rgba(0, 255, 200, 0.12);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.tag:hover {
+    background: rgba(0, 255, 200, 0.14);
+    border-color: rgba(0, 255, 200, 0.22);
+}
+
+/* =========================================
+   11. BILAN
+   ========================================= */
+.bilan-header h3 {
+    font-size: 26px;
+}
+
+/* =========================================
+   12. RESPONSIVE
+   ========================================= */
+@media (max-width: 1100px) {
+    .nav-links {
+        gap: 20px;
+    }
+
+    .entreprises-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .section-intro,
+    .bilan-card {
+        padding: 24px;
+    }
+
+    .card-header,
+    .card-body {
+        padding: 20px;
+    }
+
+    .company-info h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-banner {
+        padding-top: 55px;
+    }
+
+    .hero-content h1 {
+        font-size: 26px;
+    }
+
+    .intro-header h2,
+    .bilan-header h3 {
+        font-size: 22px;
+    }
+
+    .card-header {
+        align-items: flex-start;
+    }
+
+    .company-logo {
+        width: 54px;
+        height: 54px;
+    }
+
+    .company-logo span {
+        font-size: 16px;
+    }
+
+    .tag {
+        font-size: 12px;
+        padding: 7px 12px;
+    }
+
+    .rapport-btn {
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+    }
+}
